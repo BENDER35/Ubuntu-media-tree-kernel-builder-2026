@@ -1,0 +1,51 @@
+# Ubuntu + LinuxTV.org media tree custom kernel builder
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+> Documentation available in Spanish, English and Asturian (bable).
+
+## Description
+
+This project builds installable Ubuntu kernel packages that include the latest LinuxTV.org media tree drivers, with extra support for Hauppauge devices.
+
+## Main files
+
+- `mediatree-kbuild.sh`
+
+
+## Requirements
+
+- Git and a Bash terminal (Linux, macOS or WSL).
+- Python 3 or PowerShell depending on the script.
+- Execute permission: `chmod +x *.sh`.
+
+## Installation
+
+```bash
+git clone https://github.com/BENDER35/Ubuntu-media-tree-kernel-builder-2026.git
+cd Ubuntu-media-tree-kernel-builder-2026
+chmod +x *.sh scripts/*.sh 2>/dev/null || true
+```
+
+## Usage
+
+```bash
+sudo apt-get update
+sudo apt-get install -y git make patch fakeroot devscripts equivs build-essential libncurses-dev
+./mediatree-kbuild.sh -i
+```
+
+Run `--help` to see the actual options.
+
+## Automatic mirror
+
+Bidirectional synchronization GitHub ↔ GitLab using GitHub Actions and GitLab CI. Tokens are stored as secrets (`GITLAB_TOKEN` on GitHub, `GH_TOKEN` on GitLab).
+
+- GitHub: `BENDER35/Ubuntu-media-tree-kernel-builder-2026`
+- GitLab: `BENDER_5000/Ubuntu-media-tree-kernel-builder-2026`
+
+To force a manual sync, run `scripts/mirror-to-gitlab.sh` or `scripts/mirror-to-github.sh`.
+
+## License
+
+See the `LICENSE` file in the repository.
