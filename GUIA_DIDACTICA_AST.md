@@ -61,3 +61,9 @@ sudo apt-get install -y git make patch fakeroot devscripts equivs build-essentia
 - **dry-run**: simulación que nun cambia nada.
 
 Pa más contestu: This project builds installable Ubuntu kernel packages that include the latest LinuxTV.org media tree drivers, with extra support for Hauppauge devices..
+
+## Apéndiz: Windows
+
+1. Instala WSL2 con `wsl --install` y trabaya dende la distro Ubuntu.
+2. Pa sincronizar espeyos dende PowerShell, define `GITLAB_TOKEN` o `GH_TOKEN` y executa’l `.ps1` correspondiente en `scripts/`.
+3. Comprueba’l resultáu con `git status` y `git ls-remote` en dambes plataformes.
