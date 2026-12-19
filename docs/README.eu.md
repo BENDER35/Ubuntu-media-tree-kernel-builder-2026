@@ -1,5 +1,7 @@
 # Ubuntu-media-tree-kernel-builder-2026
 
+![Logo](logo.svg)
+
 **Ubuntu-media-tree-kernel-builder-2026** proiektua: Linux, Windows, Android (APK) eta Termux-erako eskuragarri.
 
 - Iturria: https://github.com/BENDER35/Ubuntu-media-tree-kernel-builder-2026
